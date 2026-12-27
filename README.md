@@ -4,12 +4,14 @@ A collection of HTML lab exercises, solutions, and source code for BITM third-se
 
 This repository helps students understand HTML concepts, practice lab exercises, and prepare for practical examinations.
 
+[Website source](./index.html) — open locally in a browser, or enable GitHub Pages from Settings → Pages using the main branch and root folder.
+
 ## 📚 Lab Index
 
 | Lab | Questions | Solutions | Source Code |
 |---|---|---|---|
 | HTML Lab 1 | [Questions](./lab-1/Question.md) | [PDF](./HTML_Lab_1_Short_Solutions.pdf) | [Browse Code](./lab-1/) |
-| HTML Lab 2 | — | [PDF](./HTML_Lab_2_Solutions.pdf) | [ZIP Archive](./HTML_Lab_2_Source_Code.zip) |
+| HTML Lab 2 | — | [PDF](./HTML_Lab_2_Solutions.pdf) | [Browse Code](./lab-2/) · [ZIP Archive](./HTML_Lab_2_Source_Code.zip) |
 
 ## 📂 HTML Lab 1
 
@@ -63,11 +65,15 @@ Open an HTML file directly in your web browser to view its output. Alternatively
 
 ## 🤝 Contributions
 
-Suggestions, corrections, and improvements are welcome through GitHub issues and pull requests.
+Suggestions, corrections, and improvements are welcome through GitHub issues and pull requests. See [contribution guidelines](./CONTRIBUTING.md).
 
 ## 👨‍💻 Maintainer
 
 [Aayushman Koirala](https://github.com/aayushmankoirala123-hub)
+
+## License
+
+Original code and documentation that the maintainer has rights to license are available under the [MIT License](./LICENSE). Third-party educational materials, including supplied questions, PDFs and archives, are excluded unless separately licensed by their rights holders.
 
 ## 📌 Disclaimer
 
