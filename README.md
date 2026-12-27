@@ -13,17 +13,21 @@ This repository helps students understand HTML concepts, practice lab exercises,
 
 ## 📂 HTML Lab 1
 
+[Lab 1 study guide](./lab-1/README.md)
+
 - [Lab Questions](./lab-1/Question.md)
 - [Short Solutions PDF](./HTML_Lab_1_Short_Solutions.pdf)
 
 ### HTML Programs
 
-- [Program 1](./lab-1/index1.html)
-- [Program 2](./lab-1/index2.html)
-- [Program 3](./lab-1/index3.html)
-- [Program 4](./lab-1/index4.html)
+- [Program 1 — Basic HTML structure](./lab-1/index1.html)
+- [Program 2 — Text formatting](./lab-1/index2.html)
+- [Program 3 — HTML lists](./lab-1/index3.html)
+- [Program 4 — Navigation links](./lab-1/index4.html)
 
 ## 📂 HTML Lab 2
+
+[Lab 2 study guide](./lab-2/README.md)
 
 - [Complete Solutions PDF](./HTML_Lab_2_Solutions.pdf)
 - [Source Code ZIP Archive](./HTML_Lab_2_Source_Code.zip)
